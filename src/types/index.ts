@@ -2,7 +2,7 @@
 
 export type UserRole = 'student' | 'admin';
 export type ItemType = 'lost' | 'found';
-export type ItemStatus = 'lost' | 'found' | 'claimed' | 'returned' | 'cancelled';
+export type ItemStatus = 'lost' | 'found' | 'claimed' | 'returned' | 'cancelled' | 'closed' | 'archived';
 export type ClaimStatus = 'pending' | 'accepted' | 'approved' | 'rejected';
 export type FlagStatus = 'pending' | 'reviewed' | 'dismissed' | 'actioned';
 
@@ -29,7 +29,7 @@ export interface Item {
   finderPhone?: string;
   campusId: string;
   campusName?: string;
-  cityId: string;
+  cityId?: string;
   itemName: string;
   categoryId: string;
   categoryName?: string;
@@ -69,7 +69,7 @@ export interface Claim {
 export interface Campus {
   id: string;
   _id?: string;
-  cityId: string;
+  cityId?: string;
   name: string;
   shortCode: string;
   address: string;

@@ -3,9 +3,16 @@
 
 require_once __DIR__ . '/cors.php';
 
-// Try to load Composer autoloader if present
-if (file_exists(__DIR__ . '/../vendor/autoload.php')) {
-    require_once __DIR__ . '/../vendor/autoload.php';
+// Try to load Composer autoloader if present (supports backend/vendor or root vendor)
+$autoloadCandidates = [
+    __DIR__ . '/../vendor/autoload.php',
+    __DIR__ . '/../../vendor/autoload.php',
+];
+foreach ($autoloadCandidates as $autoloadPath) {
+    if (file_exists($autoloadPath)) {
+        require_once $autoloadPath;
+        break;
+    }
 }
 
 class Database {
