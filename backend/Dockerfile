@@ -6,7 +6,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     pkg-config \
     unzip \
     git \
-    && pecl install mongodb-1.20.0 \
+    && pecl install mongodb-1.21.16 \
     && docker-php-ext-enable mongodb \
     && a2enmod rewrite headers \
     && rm -rf /var/lib/apt/lists/*
