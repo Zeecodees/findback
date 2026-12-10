@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+vendor/
+backend/vendor/
+
+# Build & TypeScript artifacts
+build/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Logs & OS files
+.DS_Store
+*.log
+
+# Environment & secrets
+.env
+.env.*
+backend/.env
+backend/.env.*
+!.env.example
+
+# Runtime backend logs, backups & uploads
+backend/logs/
+backend/backups/
+backend/uploads/
+
+# Local IDE / agent state
+.qodo/

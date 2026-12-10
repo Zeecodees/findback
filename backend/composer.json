@@ -1,0 +1,14 @@
+{
+  "name": "findback-backend",
+  "description": "FindBack Campus Lost & Found PHP MongoDB Backend",
+  "type": "project",
+  "require": {
+    "php": ">=7.4",
+    "mongodb/mongodb": "^1.15"
+  },
+  "autoload": {
+    "psr-4": {
+      "FindBack\\": "src/"
+    }
+  }
+}

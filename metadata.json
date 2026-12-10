@@ -1,0 +1,6 @@
+{
+  "name": "FindBack - Campus Lost & Found",
+  "description": "Campus Lost & Found web platform for reporting, searching, claiming, and reuniting lost and found items across Surat college campuses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
