@@ -1,5 +1,5 @@
 {
-  "name": "findback-backend",
+  "name": "zeecodees/findback-backend",
   "description": "FindBack Campus Lost & Found PHP MongoDB Backend",
   "type": "project",
   "require": {
